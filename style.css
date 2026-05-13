@@ -1,0 +1,36 @@
+.shape{
+  width: 450px;
+  height: 450px;
+  border-radius: 128px 37px 120px 37px;
+  background: #3eefd5;
+  position: relative;
+  top: 270px;
+  left: -100px;
+}
+
+.girl{
+  width: 2500px;
+}
+.text{
+position: relative;
+top: 13px;
+}
+
+.full{
+  position: relative;
+  top: 25px;
+  font-size: 30px;
+}
+.para{
+  position: relative;
+  top: 25px;
+}
+.btns{
+  position: relative;
+  top: 40px;
+}
+
+.hero{
+  position: relative;
+  top: 150px;
+}
